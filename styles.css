@@ -1,0 +1,40 @@
+body{
+    margin: 20px;
+    font-family: astloch
+                     
+
+} 
+
+                  
+.pix{
+    width: 180px;
+    border-radius: 12px;
+    border-bottom: 4px solid #bde0fe;
+    
+}
+.card:hover{
+    transform: scale(1.06);
+
+}
+.card{
+    margin: 150px auto;                                   
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #2c3e4e;
+    background-color: #cdb4db;
+    border-bottom:7px solid #ffafcc;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px #ffc8dd;
+    
+    
+}
+.text{
+    margin-top: 10px;
+}
+.dot{
+    border: 1px dotted blue;
+
+}
